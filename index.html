@@ -7,7 +7,7 @@
   <title>JS Para Onde</title>
 
   <script>
-    function myFunction() {
+    function noHead() {
       document.getElementById("demo").innerText = "Parágrafo alterado";
     }
   </script>
@@ -18,7 +18,20 @@
 
   <p id="demo">Um parágrafo.</p>
 
-  <button type="button" onclick="myFunction()">Experimente</button>
+  <button type="button" onclick="noHead()">Experimente</button>
+
+  <h1>Demonstração de JavaScript no Body</h1>
+
+  <p id="demo2">Um parágrafo.</p>
+
+  <button type="button" onclick="noBody()">Experimente</button>
+
+  <script>
+    function noBody() {
+      document.getElementById("demo2").innerText = "Parágrafo alterado";
+    }
+  </script>
+  
 </body>
 
 </html>
